@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Books — The Robbery Store</title>
+  <link rel="stylesheet" href="./assets/css/styles.css">
+</head>
+<body>
+
+  <nav class="nav">
+    <a href="./index.html" class="nav-wordmark">The Robbery Store</a>
+    <ul class="nav-links">
+      <li><a href="./books.html">Books</a></li>
+      <li><a href="./posters.html">Posters</a></li>
+      <li><a href="./merch.html">Merch</a></li>
+      <li><a href="./learn-to-rob.html">Learn to Rob</a></li>
+      <li><a href="./appreciation.html">Appreciation</a></li>
+    </ul>
+    <button class="nav-toggle" aria-label="Toggle menu">&#9776;</button>
+  </nav>
+
+  <main class="page">
+    <header class="page-header">
+      <h1>The Literature</h1>
+      <p>Essential Reading for the Modern Criminal Mind</p>
+    </header>
+
+    <div class="product-grid">
+
+      <article class="product-card">
+        <div class="product-img-wrap">
+          <img src="./assets/images/books/book-cover-1.jpg" alt="The Memoir of a Legend" loading="lazy">
+        </div>
+        <div class="product-info">
+          <p class="product-label">Autobiography — First Edition</p>
+          <h2 class="product-name">The Memoir of a Legend</h2>
+          <p class="product-desc">The origin story of Robbery Bob. A wildly exaggerated autobiography about charm, ego, ambition, nightlife, and becoming a "legend" in his own mind. Half motivational memoir, half delusional self-mythology.</p>
+        </div>
+        <div class="product-footer">
+          <span class="product-price">$34.99</span>
+          <button class="btn" data-rob>Add to Cart</button>
+        </div>
+      </article>
+
+      <article class="product-card">
+        <div class="product-img-wrap">
+          <img src="./assets/images/books/book-cover-2.jpg" alt="The Robbery Code" loading="lazy">
+        </div>
+        <div class="product-info">
+          <p class="product-label">Self-Help — Deluxe Edition</p>
+          <h2 class="product-name">The Robbery Code</h2>
+          <p class="product-desc">Bob's fake philosophy of seduction, manipulation, luxury, and "strategic romance." Every terrible life decision presented as elite wisdom from a billionaire playboy criminal.</p>
+        </div>
+        <div class="product-footer">
+          <span class="product-price">$29.99</span>
+          <button class="btn" data-rob>Add to Cart</button>
+        </div>
+      </article>
+
+      <article class="product-card">
+        <div class="product-img-wrap">
+          <img src="./assets/images/books/book-cover-3.jpg" alt="The Hairline Protocol" loading="lazy">
+        </div>
+        <div class="product-info">
+          <p class="product-label">High-Performance Guide — 3rd Print</p>
+          <h2 class="product-name">The Hairline Protocol</h2>
+          <p class="product-desc">A minimalist "science and systems" guide to preventing baldness, written with absurd seriousness. Bob rebrands himself as a high-performance optimization guru treating hair preservation like military strategy.</p>
+        </div>
+        <div class="product-footer">
+          <span class="product-price">$39.99</span>
+          <button class="btn" data-rob>Add to Cart</button>
+        </div>
+      </article>
+
+      <article class="product-card">
+        <div class="product-img-wrap">
+          <img src="./assets/images/books/book-cover-4.jpg" alt="Robbery Quotes" loading="lazy">
+        </div>
+        <div class="product-info">
+          <p class="product-label">Aphorisms — Penguin Classics Edition</p>
+          <h2 class="product-name">Robbery Quotes</h2>
+          <p class="product-desc">A fake philosophical classic in the Nietzsche tradition. Smug, pseudo-deep aphorisms about power, theft, ambition, ego, and success — written as if Bob were a misunderstood genius philosopher.</p>
+        </div>
+        <div class="product-footer">
+          <span class="product-price">$24.99</span>
+          <button class="btn" data-rob>Add to Cart</button>
+        </div>
+      </article>
+
+      <article class="product-card">
+        <div class="product-img-wrap">
+          <img src="./assets/images/books/book-cover-5.jpg" alt="The Robbery Bible" loading="lazy">
+        </div>
+        <div class="product-info">
+          <p class="product-label">Sacred Text — Gospel Edition</p>
+          <h2 class="product-name">The Robbery Bible</h2>
+          <p class="product-desc">The full transformation of Bob into a cult-like legendary figure. A satirical sacred text where his ridiculous worldview becomes a religion, complete with commandments, teachings, and mythological self-glorification.</p>
+        </div>
+        <div class="product-footer">
+          <span class="product-price">$44.99</span>
+          <button class="btn" data-rob>Add to Cart</button>
+        </div>
+      </article>
+
+    </div>
+
+    <footer class="footer">
+      &copy; The Robbery Store. All rights redistributed.
+    </footer>
+  </main>
+
+  <div id="robbery-modal" class="modal" aria-hidden="true">
+    <div class="modal-backdrop"></div>
+    <div class="modal-box">
+      <p class="modal-text">You have been robbed.</p>
+      <p class="modal-subtext">Thank you for your contribution.</p>
+      <button class="modal-close btn">Noted.</button>
+    </div>
+  </div>
+
+  <script src="./assets/js/main.js"></script>
+</body>
+</html>

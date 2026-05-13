@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Robbery Store — Luxury. Crime. Legacy.</title>
+  <link rel="stylesheet" href="./assets/css/styles.css">
+</head>
+<body>
+
+  <nav class="nav">
+    <a href="./index.html" class="nav-wordmark">The Robbery Store</a>
+    <ul class="nav-links">
+      <li><a href="./books.html">Books</a></li>
+      <li><a href="./posters.html">Posters</a></li>
+      <li><a href="./merch.html">Merch</a></li>
+      <li><a href="./learn-to-rob.html">Learn to Rob</a></li>
+      <li><a href="./appreciation.html">Appreciation</a></li>
+    </ul>
+    <button class="nav-toggle" aria-label="Toggle menu">&#9776;</button>
+  </nav>
+
+  <main class="page">
+    <section class="hero">
+      <img class="hero-bg" src="./assets/images/home/hero-bg.jpg" alt="">
+      <div class="hero-content">
+        <p class="hero-eyebrow">Est. Since the Beginning of Time</p>
+        <h1>The Robbery Store</h1>
+        <p class="hero-tagline">Luxury &nbsp;·&nbsp; Crime &nbsp;·&nbsp; Legacy</p>
+        <p class="hero-statement">
+          The Robbery Store is the world's foremost authority on premium criminal aesthetics.
+          Founded on the unshakeable principles of acquisition, redistribution, and unapologetic style,
+          we offer a curated selection of literature, fine art, and apparel for the discerning outlaw.
+        </p>
+        <div class="hero-ctas">
+          <a href="./books.html" class="btn btn-primary">Shop Books</a>
+          <a href="./posters.html" class="btn">Shop Prints</a>
+          <a href="./merch.html" class="btn">Shop Merch</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="text-align:center; border-top: 1px solid var(--border);">
+      <p style="font-size:0.7rem; letter-spacing:0.3em; text-transform:uppercase; color:var(--gray); margin-bottom:16px;">The Collection</p>
+      <h2 class="section-title centered">Everything a Criminal Needs.</h2>
+      <p style="max-width:560px; margin:0 auto; color:var(--gray); font-size:0.9rem; line-height:1.9;">
+        From the literature that started a movement, to the prints that hang in the finest lairs,
+        to the apparel that says everything without saying a word — The Robbery Store has it all.
+      </p>
+      <div style="display:flex; gap:40px; justify-content:center; margin-top:48px; flex-wrap:wrap;">
+        <a href="./books.html" style="display:flex; flex-direction:column; align-items:center; gap:12px; color:var(--gray); font-size:0.75rem; letter-spacing:0.15em; text-transform:uppercase; transition:color 0.2s;">
+          <span style="font-family:var(--font-serif); font-size:2.5rem; color:var(--white);">I.</span>
+          The Literature
+        </a>
+        <a href="./posters.html" style="display:flex; flex-direction:column; align-items:center; gap:12px; color:var(--gray); font-size:0.75rem; letter-spacing:0.15em; text-transform:uppercase; transition:color 0.2s;">
+          <span style="font-family:var(--font-serif); font-size:2.5rem; color:var(--white);">II.</span>
+          The Prints
+        </a>
+        <a href="./merch.html" style="display:flex; flex-direction:column; align-items:center; gap:12px; color:var(--gray); font-size:0.75rem; letter-spacing:0.15em; text-transform:uppercase; transition:color 0.2s;">
+          <span style="font-family:var(--font-serif); font-size:2.5rem; color:var(--white);">III.</span>
+          The Collection
+        </a>
+        <a href="./learn-to-rob.html" style="display:flex; flex-direction:column; align-items:center; gap:12px; color:var(--gray); font-size:0.75rem; letter-spacing:0.15em; text-transform:uppercase; transition:color 0.2s;">
+          <span style="font-family:var(--font-serif); font-size:2.5rem; color:var(--white);">IV.</span>
+          The Program
+        </a>
+      </div>
+    </section>
+
+    <footer class="footer">
+      &copy; The Robbery Store. All rights redistributed.
+    </footer>
+  </main>
+
+  <div id="robbery-modal" class="modal" aria-hidden="true">
+    <div class="modal-backdrop"></div>
+    <div class="modal-box">
+      <p class="modal-text">You have been robbed.</p>
+      <p class="modal-subtext">Thank you for your contribution.</p>
+      <button class="modal-close btn">Noted.</button>
+    </div>
+  </div>
+
+  <script src="./assets/js/main.js"></script>
+</body>
+</html>
